@@ -213,7 +213,7 @@ ORDER BY Total_kWh DESC;
 
 <div align="center">
 
-![WattWatch Dashboard](assets/wattwatch-dashboard.png)
+![Dataset Preview](assets/dataset-preview.png)
 
 </div>
 
@@ -225,7 +225,7 @@ ORDER BY Total_kWh DESC;
 
 <div align="center">
 
-![Dataset Preview](Power%20BI/assets/dataset-preview.png)
+![WattWatch Dashboard](assets/wattwatch-dashboard.png)
 
 </div>
 
