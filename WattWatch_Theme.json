@@ -1,0 +1,41 @@
+{
+  "name": "WattWatch Energy",
+  "dataColors": ["#13A89E", "#F4A300", "#3D5A80", "#E4572E", "#8DA9C4", "#0B2545", "#7BC8A4", "#B5651D"],
+  "background": "#FFFFFF",
+  "foreground": "#0B2545",
+  "tableAccent": "#13A89E",
+  "good": "#2E9E6B",
+  "neutral": "#F4A300",
+  "bad": "#E4572E",
+  "minimum": "#D9F2EF",
+  "center": "#13A89E",
+  "maximum": "#0B2545",
+  "textClasses": {
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#3D5A80"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#0B2545"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#0B2545"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{
+          "show": true,
+          "fontColor": {"solid": {"color": "#0B2545"}},
+          "fontSize": 12,
+          "fontFamily": "Segoe UI Semibold",
+          "alignment": "left"
+        }],
+        "background": [{
+          "show": true,
+          "color": {"solid": {"color": "#FFFFFF"}},
+          "transparency": 0
+        }],
+        "border": [{
+          "show": true,
+          "color": {"solid": {"color": "#DCE3EC"}},
+          "radius": 8
+        }]
+      }
+    }
+  }
+}
