@@ -1,0 +1,62 @@
+==============================================================
+   WATTWATCH | URBAN ENERGY CONSUMPTION - KEY FINDINGS
+   Smart City Energy Analytics  |  Jan - Dec 2025
+==============================================================
+
+SNAPSHOT
+--------------------------------------------------------------
+  Total Consumption   :  279.25K kWh
+  Avg Peak Usage      :  6.97 kW
+  Total Outage Time   :  88,900 minutes
+  Total Est. Cost     :  2.04M
+  Data Analysed       :  10,000 meter readings
+
+
+ACTIONABLE INSIGHTS
+--------------------------------------------------------------
+
+[1] ENERGY HOTSPOT: NORTH ZONE
+    * Finding : North uses the most power - 58,609 kWh (21% of total)
+                and has the highest avg cost per reading (219.43).
+    * Action  : Run an energy audit and load-balancing program in North first.
+
+[2] INDUSTRIAL USERS DRIVE DEMAND
+    * Finding : Industrial = 118,861 kWh (42.6%), Commercial = 104,676 kWh
+                (37.5%), Residential = 55,715 kWh (20.0%).
+                All top 5 meters are Industrial.
+    * Action  : Offer time-of-use tariffs and efficiency incentives to
+                large Industrial and Commercial users.
+
+[3] WEEKENDS HAVE HIGHER PEAK LOAD
+    * Finding : Avg peak is 7.27 kW on weekends vs 6.84 kW on weekdays.
+                Sunday is highest (7.37 kW), Thursday is lowest (6.43 kW).
+    * Action  : Plan demand-response for weekends; schedule maintenance
+                on low-demand days.
+
+[4] SEASONAL DEMAND PEAKS
+    * Finding : Highest in July (26,609 kWh), March and December;
+                lowest in November (20,013 kWh) and April.
+    * Action  : Boost supply readiness before peak months; do upgrades
+                in low-demand months.
+
+[5] UNRELIABLE SUPPLY: CENTRAL AND WEST
+    * Finding : Central has the most outage minutes (18,495); West has
+                the most outage events (676). Both rank lowest in
+                efficiency (high usage + frequent outages).
+    * Action  : Prioritise grid upgrades and preventive maintenance
+                in Central and West.
+
+[6] FAULTY METERS NEED REPLACEMENT
+    * Finding : 606 readings (6.1%) come from Faulty meters, which show
+                about 16% more outage time than Active meters.
+                Repeat offenders: MTR01878 (West), MTR00010 (North).
+    * Action  : Inspect and replace repeatedly faulty meters to keep
+                billing and data accurate.
+
+[7] COST IS CONCENTRATED IN COMMERCIAL + INDUSTRIAL
+    * Finding : These two segments make up about 86% of the 2.04M cost.
+                North (437K) and East (420K) are the costliest zones.
+    * Action  : Focus tariff review and demand-side management on these
+                segments, starting in North and East.
+
+==============================================================
