@@ -219,9 +219,9 @@ ORDER BY Total_kWh DESC;
 
 <br/>
 
-### 🗂️ 2. Dataset Preview
+### 📊 1. WattWatch Dashboard
 
-> A look at the raw `SmartCityEnergy.csv` data used in the project.
+> Main report page with slicers, KPI cards, geo heatmap, monthly trend, consumer-type bar chart and meter health table.
 
 <div align="center">
 
